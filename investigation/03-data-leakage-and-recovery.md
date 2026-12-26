@@ -19,13 +19,13 @@ Correlate evidence from the workstation, removable media and historical artifact
 
 ### Volume Shadow Copy
 
-The team examined System Volume Information, identified a shadow copy dated 25 March 2015, and used historical versions of cloud-related artifacts to complement the current file-system evidence.
+The System Volume Information was examined, identified a shadow copy dated 25 March 2015, and used historical versions of cloud-related artifacts to complement the current file-system evidence.
 
 ![Volume Shadow Copy artifact](../evidence/07-volume-shadow-copy.png)
 
 ### Cloud deletion evidence
 
-The team examined Google Drive sync artifacts, including a historical SQLite database, and used a query against the cloud_entry table to identify records flagged as removed. A sync-log screenshot from the original report shows deletion-related events for two files.
+The Google Drive sync artifacts were examined, including a historical SQLite database, and used a query against the cloud_entry table to identify records flagged as removed. A sync-log screenshot from the original report shows deletion-related events for two files.
 
 ![Sync log deletion-related events](../evidence/08-cloud-deletion-log.png)
 
@@ -39,13 +39,13 @@ Downloaded installers associated with cleanup utilities and deletion-related art
 
 ### Deleted USB file analysis
 
-Autopsy identified unallocated files in the second USB image. The team examined file names, sizes, metadata and recoverable content and documented extracted artifacts.
+Autopsy identified unallocated files in the second USB image. The file names, sizes, metadata and recoverable content were examined and documented extracted artifacts.
 
 ![Deleted entries in USB orphan-file directory](../evidence/10-usb-deleted-files.png)
 
 ### CD-R carved files
 
-The team examined carved files from the optical-media image. File types and headers were used alongside available file-system metadata to interpret recovered items.
+The carved files were examined from the optical-media image. File types and headers were used alongside available file-system metadata to interpret recovered items.
 
 ![Carved files in CD-R evidence](../evidence/11-cd-r-carved-files.png)
 
