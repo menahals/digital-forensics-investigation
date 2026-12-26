@@ -1,7 +1,6 @@
 # Selected forensic evidence
 
-These screenshots are from the original coursework's examination of the simulated NIST CFReDS dataset. They show case-specific filenames, artifact metadata and training-case account references rather than real personal correspondence. Screenshots exposing investigator machine paths, personal email addresses and student details are excluded. The original report and raw evidence images are not distributed.
-
+These screenshots are from the original coursework's examination of the simulated NIST CFReDS dataset. They show case-specific filenames, artifact metadata and training-case account references rather than real personal correspondence. 
 | Screenshot | Evidence shown | Original report reference |
 | --- | --- | --- |
 | [PC image metadata](01-pc-image-metadata.png) | Image format, size, MD5 and SHA-1 | Q1, Figure 2 |
