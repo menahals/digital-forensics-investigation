@@ -1,0 +1,5 @@
+evidence_id,media,image_filename,md5,sha1,md5_verification,sha1_verification,source
+E01,Windows PC,cfreds_2015_data_leakage_pc.E01,a49d1254c873808c58e6f1bcd60b5bde,afe5c9ab487bd47a8a9856b1371c2384d44fd785,Match,Match,Original report Q1 Figures 1-2
+E02,USB 1,cfreds_2015_data_leakage_rm#1.E01,8bfa4230bf4e35db966b8c1a9321a0b1,f6bb840e98dd7c325af45539313fc3978fff812c,Match,Match,Original report Q1 Figures 3-4
+E03,USB 2,cfreds_2015_data_leakage_rm#2.E01,b4644902acab4583a1d0f9f1a08faa77,048961a85ca3eced8cc73f1517442d31d4dca0a3,Match,Match,Original report Q1 Figures 5-6
+E04,CD-R Type 3,cfreds_2015_data_leakage_rm#3_type3.E01,df914108fb3d86744eb688eba482fbdf,7f3c2eb1f1e2db97be6e963625402a0e362a532c,Match,Match,Original report Q1 Figure 7
