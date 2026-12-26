@@ -56,8 +56,6 @@ An evidence-led investigation of a simulated insider data leakage incident using
 
 Digital forensics · Evidence integrity · Chain of custody · Windows Registry analysis · File-system analysis · Timeline reconstruction · Artifact correlation · Deleted-file recovery · Incident reporting
 
-## Project context and contribution
+---
 
-Completed as a collaborative Introduction to Digital Forensics course project at Abu Dhabi University in June 2025. My responsibilities included evidence identification and integrity verification, Windows system and user-artifact analysis, the executive summary, forensic study documentation and chain-of-custody documentation. The repository also summarizes the team's removable-media, email, cloud and recovery findings.
-
-The investigation used provided simulated forensic images, not a live incident. Only selected screenshots and summarized findings are published here; raw disk images, extracted documents, private correspondence and the original coursework report are excluded.
+‼️ **Note:** This project is shared for career and portfolio purposes only. Reusing, copying, or submitting this work as your own, especially for academic credit, is not permitted and may violate academic integrity policies.
