@@ -33,7 +33,7 @@ Evidence IDs in this repository are simplified labels; the original lab image fi
 | USB 2 | Match | Match |
 | CD-R Type 3 | Match | Match |
 
-The original FTK Imager verification dialogs and report document the matches. The following selected screenshots show the recorded image metadata in Autopsy; they are not additional independent verification runs.
+The original FTK Imager verification dialogs and report document the matches. The following selected screenshots show the recorded image metadata in Autopsy.
 
 ### PC image metadata
 
@@ -49,6 +49,6 @@ The PC evidence image had a logical size of 21,474,836,480 bytes (20 GiB). The U
 
 Hash comparison supports detection of changes to evidence. MD5 and SHA-1 were the algorithms stored with this historical training dataset; for new forensic acquisitions, SHA-256 is preferable as a modern integrity hash. Retained evidence identifiers, acquisition metadata, recorded handling and repeatable examination steps support auditability.
 
-The supplied images were examined in the coursework; this is not a claim that we physically seized the original devices. No original custody forms or signatures are published.
+The supplied images were examined in the coursework; this is not a claim that we physically seized the original devices. 
 
 [Hash values CSV](../data/evidence_hashes.csv) · [Project overview](../README.md)
