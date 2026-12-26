@@ -1,6 +1,6 @@
 # Four-day incident timeline
 
-The following is a concise, date-level reconstruction of the supplied training case. It draws on the team's report and selected tool screenshots. Artifact timestamp types and display time zones differ, so date ranges are used where the report does not establish a single normalized time.
+The following is a concise, date-level reconstruction of the supplied training case. 
 
 | Date / period (2015) | Reconstructed activity | Supporting artifact |
 | --- | --- | --- |
@@ -21,10 +21,10 @@ The following is a concise, date-level reconstruction of the supplied training c
 | Shadow copy | 2015-03-25 | System Volume Information artifact date |
 | ShutdownTime (Windows FILETIME) | 2015-03-25 15:31:05 | Decoded registry value |
 
-The exact time zone is not shown on the two Registry Explorer data-interpreter screenshots or on the WordWheelQuery record. Their values are preserved as displayed rather than converted or assigned a guessed zone. The SYSTEM time-zone evidence and Autopsy's Asia/Dubai display settings are documented in the endpoint analysis.
+The SYSTEM time-zone evidence and Autopsy's Asia/Dubai display settings are documented in the endpoint analysis.
 
 ## Investigation conclusion
 
-The multi-source investigation supported a simulated insider data leakage scenario involving email, cloud storage and removable media, with additional artifacts consistent with attempts to conceal activity. Evidence verification, endpoint analysis and recovery findings were documented in the original team report.
+The multi-source investigation supported a simulated insider data leakage scenario involving email, cloud storage and removable media, with additional artifacts consistent with attempts to conceal activity. 
 
 [CSV timeline](../data/incident_timeline.csv) · [Windows artifact analysis](02-windows-artifacts.md) · [Recovery findings](03-data-leakage-and-recovery.md) · [Project overview](../README.md)
